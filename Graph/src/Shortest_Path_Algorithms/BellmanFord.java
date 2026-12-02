@@ -22,7 +22,7 @@ public class BellmanFord {
             }
         }
 
-        // Nth itheration fro cycle detection
+        // Nth iteration from cycle detection
         ArrayList<Integer> res = new ArrayList<>();
 
         for(int[] edge : edges) {
