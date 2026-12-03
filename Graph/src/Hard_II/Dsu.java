@@ -4,11 +4,13 @@ class Dsu {
     int[] parent;
     int[] size;
     int component;
+    int island;
 
     Dsu (int n) {
         parent = new int[n];
         size = new int[n];
         component = n;
+        island = 0;
 
         for (int i=0; i<n; i++) {
             parent[i]= i;
@@ -37,5 +39,6 @@ class Dsu {
         }
 
         component--;
+        island--;
     }
 }
